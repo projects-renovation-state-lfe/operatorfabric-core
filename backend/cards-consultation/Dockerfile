@@ -1,4 +1,4 @@
-FROM azul/zulu-openjdk-alpine:21.0.13.1-jre@sha256:ef5b08a60175d0e03db4fa885650657be0572d64d1e9e0efc05dd638f9a50feb
+FROM azul/zulu-openjdk-alpine:21.0.13.1-jre@sha256:c0dcc2b582c200df9d590a2ddb35d55ae680978feb16b1f2f51281a2c347f199
 VOLUME /tmp
 ARG JAR_FILE
 RUN apk --no-cache add bash
